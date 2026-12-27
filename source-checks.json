@@ -1,0 +1,361 @@
+{
+  "checks": [
+    {
+      "check": "required source fields in the DataSF resource probe",
+      "observed": "all required fields present among ['cnn', 'from_street', 'functional_class', 'latitude', 'line', 'longitude', 'pci_change_date', 'pci_score', 'street_accepted_for_maintenance', 'street_name', 'to_street', 'treatment_or_survey', 'x', 'y']",
+      "expected": "required fields present: cnn, pci_score, pci_change_date, treatment_or_survey, functional_class, street_accepted_for_maintenance, line",
+      "passed": true
+    },
+    {
+      "check": "source event type values",
+      "observed": "observed event type counts: [('Survey', 272167), ('Treatment', 35564)]",
+      "expected": "the source contains Survey and Treatment event type values; any other observed values are recorded here and excluded from construction rather than aborting the build",
+      "passed": true
+    },
+    {
+      "check": "source retrieval for sf_pci_decision_surveys",
+      "observed": "110626 records across 6 pages",
+      "expected": "at least one record retrieved and pages read until a short page",
+      "passed": true
+    },
+    {
+      "check": "usable decision survey rows",
+      "observed": "usable segment-survey pairs: 110626; survey records seen in window: 110626; invalid PCI values: 0; unusable geometry: 0; missing CNN: 0; repeated segment-date pairs resolved deterministically: 0",
+      "expected": "at least one Survey record has PCI in 0-100, a parseable Line geometry, and a date inside the frozen window",
+      "passed": true
+    },
+    {
+      "check": "source retrieval for sf_pci_events",
+      "observed": "307661 records across 16 pages",
+      "expected": "at least one record retrieved and pages read until a short page",
+      "passed": true
+    },
+    {
+      "check": "source event deduplication",
+      "observed": "300833 unique dated events from 307661 source rows; exact duplicates removed: 6828",
+      "expected": "duplicate exact records removed and dated events remain for prior history and labeling",
+      "passed": true
+    },
+    {
+      "check": "source event coverage frontier",
+      "observed": "latest dated Survey or Treatment record: 2026-12-24; latest dated Treatment record: 2026-12-24",
+      "expected": "the source records dated events at least through 2020-01-01 so some four-year outcome windows can be observed",
+      "passed": true
+    },
+    {
+      "check": "decision rows accounted for",
+      "observed": "built rows: 110626; excluded unobserved-window zero rows: 0 ({'train': 0, 'eval': 0, 'holdout': 0}); usable decision pairs: 110626",
+      "expected": "every usable decision pair is either built with an observed outcome or excluded as an unobserved window",
+      "passed": true
+    },
+    {
+      "check": "zero labels require complete outcome windows",
+      "observed": "shipped zero-label rows whose four-year window ends after 2026-12-24: 0; excluded rows with unobserved windows: 0 ({'train': 0, 'eval': 0, 'holdout': 0})",
+      "expected": "every shipped zero label has a four-year window that ends on or before the latest dated source event 2026-12-24; unknown outcomes are excluded, never labeled 0",
+      "passed": true
+    },
+    {
+      "check": "coordinate frame validation",
+      "observed": "share of decision segments inside the San Francisco bounding box: 1.0000; coordinate order swapped during construction: False",
+      "expected": "at least half of the decision segments fall inside latitude 37 to 38 and longitude -123 to -122, confirming degree units and a consistent coordinate order, swapping the two fields when the source stores latitude first",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "prior treatment features exclude scored labels",
+      "observed": "latest Treatment event used by prior-treatment features: 2015-12-21; rows with prior-treatment history: 91461; eval or holdout rows with prior-treatment history: 52721; eval or holdout prior-treatment feature events that are also scored positive labels: 0",
+      "expected": "every Treatment event used by prior_treatment_count and years_since_last_treatment is dated before the training window end 2016-01-01, and no feature event for a scored row is a scored positive label",
+      "passed": true
+    },
+    {
+      "check": "train split nonempty",
+      "observed": "48333 rows",
+      "expected": "at least one row in the train window",
+      "passed": true
+    },
+    {
+      "check": "train split label coverage",
+      "observed": "positives: 11956; negatives: 36377",
+      "expected": "the train split contains at least one positive and one negative observed outcome",
+      "passed": true
+    },
+    {
+      "check": "eval split nonempty",
+      "observed": "26625 rows",
+      "expected": "at least one row in the eval window",
+      "passed": true
+    },
+    {
+      "check": "eval split label coverage",
+      "observed": "positives: 4434; negatives: 22191",
+      "expected": "the eval split contains at least one positive and one negative observed outcome",
+      "passed": true
+    },
+    {
+      "check": "holdout split nonempty",
+      "observed": "35668 rows",
+      "expected": "at least one row in the holdout window",
+      "passed": true
+    },
+    {
+      "check": "holdout split label coverage",
+      "observed": "positives: 5547; negatives: 30121",
+      "expected": "the holdout split contains at least one positive and one negative observed outcome",
+      "passed": true
+    },
+    {
+      "check": "one row per segment survey identifier",
+      "observed": "110626 rows and 110626 unique segment survey identifiers",
+      "expected": "row count equals the number of distinct composite identifiers",
+      "passed": true
+    },
+    {
+      "check": "no segment survey date repeated across splits",
+      "observed": "0 segment-date pairs assigned to more than one split; distinct segment numbers: 12939; segment numbers appearing at different dates in more than one split: 12918",
+      "expected": "0 duplicated segment-date pairs across the three files; repeated segment numbers are allowed at distinct survey dates and each row stays in the split of its own decision date; this is a known-segment temporal split, not an entity-isolated split",
+      "passed": true
+    },
+    {
+      "check": "known-segment temporal split and positive label overlap",
+      "observed": "distinct segment numbers: 12939; segment numbers in more than one split: 12918; Treatment events used as positive labels in more than one split: 2812; scored prior-treatment feature overlaps: 0",
+      "expected": "the frozen split is chronological by decision survey date; shared segment numbers and shared positive Treatment events are permitted and disclosed, no segment-date pair is repeated across files, and no entity-isolation claim is made",
+      "passed": true
+    },
+    {
+      "check": "fixed half-open split windows",
+      "observed": "0 rows outside their assigned split window",
+      "expected": "train before 2016-01-01; eval from 2016-01-01 up to 2019-01-01; holdout from 2019-01-01 up to 2022-01-01",
+      "passed": true
+    },
+    {
+      "check": "binary target values",
+      "observed": "0 rows with a target outside 0 or 1",
+      "expected": "target values are only 0 or 1",
+      "passed": true
+    },
+    {
+      "check": "declared output columns",
+      "observed": "0 rows with unexpected or missing columns",
+      "expected": "exact columns: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "passed": true
+    },
+    {
+      "check": "pci_score has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "survey_year has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "survey_month has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "functional_class has non-missing values",
+      "observed": "110618 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "street_accepted_for_maintenance has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "latitude has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "longitude has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "segment_length_m has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "prior_survey_count has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "prior_pci_score has non-missing values",
+      "observed": "110559 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "years_since_prior_survey has non-missing values",
+      "observed": "110559 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "pci_change_from_prior has non-missing values",
+      "observed": "110559 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "prior_treatment_count has non-missing values",
+      "observed": "110626 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "years_since_last_treatment has non-missing values",
+      "observed": "91461 non-missing values out of 110626",
+      "expected": "at least one non-missing value for every declared feature",
+      "passed": true
+    },
+    {
+      "check": "street accepted coverage",
+      "observed": "0 missing values out of 110626",
+      "expected": "at least one non-missing maintenance acceptance value",
+      "passed": true
+    },
+    {
+      "check": "street accepted field values",
+      "observed": "values outside Yes or No after normalization: []",
+      "expected": "all non-missing maintenance acceptance values normalize to Yes or No",
+      "passed": true
+    },
+    {
+      "check": "functional class coverage",
+      "observed": "8 missing values out of 110626",
+      "expected": "at least one non-missing functional class value",
+      "passed": true
+    },
+    {
+      "check": "prior history causal ordering",
+      "observed": "0 prior-history events dated at or after the decision survey",
+      "expected": "0 prior-history events used on or after the decision survey date",
+      "passed": true
+    },
+    {
+      "check": "label treatment window",
+      "observed": "22747 positive treatment links with offsets 1 to 1461 days",
+      "expected": "every positive treatment is strictly after the decision survey and at most 1461 days after it",
+      "passed": true
+    },
+    {
+      "check": "prior survey history coverage",
+      "observed": "67 rows without a prior Survey",
+      "expected": "at least one row has prior Survey history",
+      "passed": true
+    },
+    {
+      "check": "prior treatment history coverage",
+      "observed": "19165 rows without an eligible prior Treatment",
+      "expected": "at least one row has prior eligible Treatment history",
+      "passed": true
+    },
+    {
+      "check": "latitude and longitude ranges",
+      "observed": "0 rows outside valid coordinate ranges",
+      "expected": "latitude from -90 to 90 and longitude from -180 to 180",
+      "passed": true
+    },
+    {
+      "check": "segment length positive",
+      "observed": "0 rows with nonpositive segment length",
+      "expected": "all segment lengths are positive meters",
+      "passed": true
+    },
+    {
+      "check": "decision PCI range",
+      "observed": "0 rows with PCI outside 0-100",
+      "expected": "all decision PCI values are from 0 to 100 on the pavement condition index scale",
+      "passed": true
+    },
+    {
+      "check": "pavement condition index scale",
+      "observed": "minimum 0.0000; maximum 100.0000",
+      "expected": "pavement condition index values lie on the 0 to 100 point scale used by the publisher",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "segment length frame",
+      "observed": "median segment length 97.46 meters; shortest 1.6729 meters",
+      "expected": "median segment length between 5 and 5000 meters, consistent with city street segments measured in meters",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "documented example CNN records",
+      "observed": "records for CNN 1458000: 31; event type counts: [('Survey', 22), ('Treatment', 9)]; functional classes: ['Residential']",
+      "expected": "the documented example CNN 1458000 returns both Survey and Treatment records from the source",
+      "passed": true
+    },
+    {
+      "check": "train CSV written",
+      "observed": "path /output/extract/public/train.csv exists: True; bytes: 6044770",
+      "expected": "non-empty CSV file",
+      "passed": true
+    },
+    {
+      "check": "train CSV header",
+      "observed": "header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "expected": "exact header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "passed": true
+    },
+    {
+      "check": "train CSV row count",
+      "observed": "48333 data rows",
+      "expected": "48333 expected rows",
+      "passed": true
+    },
+    {
+      "check": "eval CSV written",
+      "observed": "path /output/extract/public/eval.csv exists: True; bytes: 3335148",
+      "expected": "non-empty CSV file",
+      "passed": true
+    },
+    {
+      "check": "eval CSV header",
+      "observed": "header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "expected": "exact header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "passed": true
+    },
+    {
+      "check": "eval CSV row count",
+      "observed": "26625 data rows",
+      "expected": "26625 expected rows",
+      "passed": true
+    },
+    {
+      "check": "holdout CSV written",
+      "observed": "path /output/extract/private/holdout.csv exists: True; bytes: 4477462",
+      "expected": "non-empty CSV file",
+      "passed": true
+    },
+    {
+      "check": "holdout CSV header",
+      "observed": "header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "expected": "exact header: ['segment_survey_id', 'survey_date', 'pci_score', 'survey_year', 'survey_month', 'functional_class', 'street_accepted_for_maintenance', 'latitude', 'longitude', 'segment_length_m', 'prior_survey_count', 'prior_pci_score', 'years_since_prior_survey', 'pci_change_from_prior', 'prior_treatment_count', 'years_since_last_treatment', 'treated_4y']",
+      "passed": true
+    },
+    {
+      "check": "holdout CSV row count",
+      "observed": "35668 data rows",
+      "expected": "35668 expected rows",
+      "passed": true
+    }
+  ]
+}

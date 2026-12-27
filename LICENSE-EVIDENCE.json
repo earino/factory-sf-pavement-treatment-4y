@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "terms_url": "https://opendatacommons.org/licenses/pddl/1.0/",
+  "terms_sha256": "40df1180e82d7f40288ff7be41c4eb4b0cc9d58e4722dd090c63245dcf2141e9",
+  "terms_origin": "live fetch",
+  "documentation_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+  "documentation_sha256": "54e8773f26c08b7c1473e05146623295255da99aee9c45e612e221215b96edfc",
+  "documentation_captured": true,
+  "quoted_excerpt": "intended to allow you to freely share, modify, and use this work for any purpose and without any restrictions",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

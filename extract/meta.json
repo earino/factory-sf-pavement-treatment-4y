@@ -1,0 +1,53 @@
+{
+  "name": "sf-pavement-treatment-4y",
+  "description": "Will a San Francisco street segment receive a full curb-to-curb resurfacing treatment within four years of its pavement condition survey?",
+  "target": "treated_4y",
+  "positive_label": 1,
+  "id_columns": [
+    "segment_survey_id"
+  ],
+  "columns": [
+    "segment_survey_id",
+    "survey_date",
+    "pci_score",
+    "survey_year",
+    "survey_month",
+    "functional_class",
+    "street_accepted_for_maintenance",
+    "latitude",
+    "longitude",
+    "segment_length_m",
+    "prior_survey_count",
+    "prior_pci_score",
+    "years_since_prior_survey",
+    "pci_change_from_prior",
+    "prior_treatment_count",
+    "years_since_last_treatment",
+    "treated_4y"
+  ],
+  "rows": {
+    "train": 48333,
+    "eval": 26625,
+    "holdout": 35668
+  },
+  "positive_rate": {
+    "train": 0.24736722322222912,
+    "eval": 0.16653521126760562,
+    "holdout": 0.1555175507457665
+  },
+  "split": {
+    "eval": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2016-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2022-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2016-01-01T00:00:00.000",
+      "start": null
+    }
+  },
+  "split_description": "Fixed chronological boundaries by decision survey date: train through 2015-12-31; eval 2016-01-01 through 2018-12-31; holdout 2019-01-01 through 2021-12-31. No embargo; each CNN appears in exactly one split, so no segment is shared across splits."
+}

@@ -1,0 +1,198 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://opendatacommons.org/licenses/pddl/1.0/",
+    "bytes": 41513,
+    "sha256": "40df1180e82d7f40288ff7be41c4eb4b0cc9d58e4722dd090c63245dcf2141e9",
+    "retrieved_at_unix": 1798387123.2651842,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+    "bytes": 571764,
+    "sha256": "54e8773f26c08b7c1473e05146623295255da99aee9c45e612e221215b96edfc",
+    "retrieved_at_unix": 1798387124.8098896,
+    "transport_attempts": 1
+  },
+  "sf_pci_probe_record.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24limit=1",
+    "bytes": 519,
+    "sha256": "6bbb9629d8f768943dd3337f6688206c94554b492ab7f8b7d9fefc58acbad8b9",
+    "retrieved_at_unix": 1798387125.4863384,
+    "transport_attempts": 1
+  },
+  "sf_pci_group_event_types.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=treatment_or_survey%2Ccount%28%2A%29%20AS%20n&%24group=treatment_or_survey",
+    "bytes": 97,
+    "sha256": "7d665041144e4eab2a73a380d9708ab8638c2ba57804602d09d95441aa841d50",
+    "retrieved_at_unix": 1798387126.204764,
+    "transport_attempts": 1
+  },
+  "sf_pci_probe_order.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn&%24limit=1&%24order=%3Aid",
+    "bytes": 19,
+    "sha256": "0b812575c1c4ba89fc4de259c916b6370346f1bc637e1a2d5b0538c77e0482d2",
+    "retrieved_at_unix": 1798387126.802,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000000000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=0&%24order=%3Aid",
+    "bytes": 6423208,
+    "sha256": "c04022057f1fde4803be3b5c14ca9e183cdc4d7bd25ba253d2547f0617593302",
+    "retrieved_at_unix": 1798387129.1353571,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000020000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=20000&%24order=%3Aid",
+    "bytes": 6445534,
+    "sha256": "d9fafa4bb3610c01ebdeecbcaa0e2cb5666483887c9a60451ece18f909bd111f",
+    "retrieved_at_unix": 1798387131.0640655,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000040000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=40000&%24order=%3Aid",
+    "bytes": 6481001,
+    "sha256": "93a048c9bb41c4d7042e473299ad8a48e18665b4630e7d6c4b4c2c3511571c52",
+    "retrieved_at_unix": 1798387140.2121542,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000060000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=60000&%24order=%3Aid",
+    "bytes": 6606842,
+    "sha256": "b8a0e03ef6d3205d9f79d2e5ccfd8d6480a47e87c232afd91d60e6ad697c7fe2",
+    "retrieved_at_unix": 1798387146.503006,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000080000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=80000&%24order=%3Aid",
+    "bytes": 6594497,
+    "sha256": "3168f6b64918a1716e6fb83ef129617fc830c1314063f946bfd7929fb8afd43a",
+    "retrieved_at_unix": 1798387152.765781,
+    "transport_attempts": 1
+  },
+  "sf_pci_decision_surveys_000100000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class%2Cstreet_accepted_for_maintenance%2Cline&%24where=treatment_or_survey%20%3D%20%27Survey%27%20AND%20cnn%20IS%20NOT%20NULL%20AND%20line%20IS%20NOT%20NULL%20AND%20pci_change_date%20%3E%3D%20%272010-01-01T00%3A00%3A00%27%20AND%20pci_change_date%20%3C%20%272022-01-01T00%3A00%3A00%27%20&%24limit=20000&%24offset=100000&%24order=%3Aid",
+    "bytes": 3509174,
+    "sha256": "5eb919070bfbe9ce8a7110d138aa8394ef11e7b2da796086d140051dbde972d6",
+    "retrieved_at_unix": 1798387165.933852,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000000000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=0&%24order=%3Aid",
+    "bytes": 2225427,
+    "sha256": "9e529b6e04674edf631c3e3067e349e17c9fdcfb5ab1a8b68f54ce6ae14f064f",
+    "retrieved_at_unix": 1798387167.7813418,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000020000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=20000&%24order=%3Aid",
+    "bytes": 2225847,
+    "sha256": "e2e2ecd1eb67276afe30cd361c1e9e39563d2f3931e0539b9ae88b206dc8c6b3",
+    "retrieved_at_unix": 1798387169.4157531,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000040000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=40000&%24order=%3Aid",
+    "bytes": 2225801,
+    "sha256": "60b900d4cda72a54a1f6c35629ca73c388ac69ebc93710f9d6e01a0aeeac2046",
+    "retrieved_at_unix": 1798387171.200864,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000060000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=60000&%24order=%3Aid",
+    "bytes": 2225894,
+    "sha256": "4d185c5a23e0b4754e3e830b89c3bb5b39f663979e5bb7836127adf7db610269",
+    "retrieved_at_unix": 1798387172.8847508,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000080000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=80000&%24order=%3Aid",
+    "bytes": 2225706,
+    "sha256": "f2490e34ad20f9fd5c177900fa80a23ef48bc2d1986ccf82d697cae3bd2db326",
+    "retrieved_at_unix": 1798387174.7818706,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000100000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=100000&%24order=%3Aid",
+    "bytes": 2225810,
+    "sha256": "a51a6d8236cd33e4b787bbfa655fafbbe998805d27ffe94765c876d9083a285f",
+    "retrieved_at_unix": 1798387176.639169,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000120000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=120000&%24order=%3Aid",
+    "bytes": 2230919,
+    "sha256": "6803fc58a0f2a2189038dc412c0ef772b38282f3383fadca06fd4f40c0e3f482",
+    "retrieved_at_unix": 1798387178.400581,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000140000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=140000&%24order=%3Aid",
+    "bytes": 2238109,
+    "sha256": "97becc378d98eee4e67d364edabb863d52cd168ac72103a1b4582ebd1d62a543",
+    "retrieved_at_unix": 1798387180.6056926,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000160000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=160000&%24order=%3Aid",
+    "bytes": 2238479,
+    "sha256": "a135333953c68bcfaa161b0038259e85ba80df1a3b225886b60df84e453feab2",
+    "retrieved_at_unix": 1798387182.3381858,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000180000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=180000&%24order=%3Aid",
+    "bytes": 2238091,
+    "sha256": "847f18af60e853ae0d63cfb8ceda1caa275eaf94dd14be6db321c6f072c090c9",
+    "retrieved_at_unix": 1798387185.0682883,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000200000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=200000&%24order=%3Aid",
+    "bytes": 2238250,
+    "sha256": "48c660be6490f99d380e6c2a7913bb1fcf6815b7ef821ddec43ccf612671fc99",
+    "retrieved_at_unix": 1798387187.0536258,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000220000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=220000&%24order=%3Aid",
+    "bytes": 2238138,
+    "sha256": "df4a47e274cfd6d5154f23e2cef89957cdeea6c5bf492b1c924584ac0b3c8b4d",
+    "retrieved_at_unix": 1798387188.9901226,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000240000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=240000&%24order=%3Aid",
+    "bytes": 2238093,
+    "sha256": "7edfb075eef93e190fb78caffff6c31b3df40fd9b1bac23baafecacf92bb62fc",
+    "retrieved_at_unix": 1798387191.2572858,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000260000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=260000&%24order=%3Aid",
+    "bytes": 2234912,
+    "sha256": "d9370f08a955333d865fec766eda61cba09332494fa435f3b69f49e83b78603a",
+    "retrieved_at_unix": 1798387194.065555,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000280000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=280000&%24order=%3Aid",
+    "bytes": 2226977,
+    "sha256": "9dde2d66255f933ea30a1db3e2ca2f53e21f6e560d1bc26714d323e1c3be33d0",
+    "retrieved_at_unix": 1798387199.6720755,
+    "transport_attempts": 1
+  },
+  "sf_pci_events_000300000.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey&%24where=%28treatment_or_survey%20%3D%20%27Survey%27%20OR%20treatment_or_survey%20%3D%20%27Treatment%27%29%20AND%20cnn%20IS%20NOT%20NULL%20AND%20pci_change_date%20IS%20NOT%20NULL&%24limit=20000&%24offset=300000&%24order=%3Aid",
+    "bytes": 887772,
+    "sha256": "1c2a94ef1dac64a056c81e47f3324ece48446038f6afd5d2e20c05e0af52adad",
+    "retrieved_at_unix": 1798387202.641587,
+    "transport_attempts": 1
+  },
+  "sf_pci_example_cnn_0.json": {
+    "url": "https://data.sf.gov/resource/78va-8dhi.json?%24select=cnn%2Cpci_score%2Cpci_change_date%2Ctreatment_or_survey%2Cfunctional_class&%24where=cnn%20%3D%20%271458000%27&%24limit=200",
+    "bytes": 4497,
+    "sha256": "458c27c648ed45ba481c4da36297f310d78c312f28d6931e9ef3975f210969c7",
+    "retrieved_at_unix": 1798387207.572373,
+    "transport_attempts": 1
+  }
+}

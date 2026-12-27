@@ -1,0 +1,443 @@
+{
+  "schema": "factory-1",
+  "dataset": "sf-pavement-treatment-4y",
+  "version": "v-e3ef392382fe39e1",
+  "artifact_version": "193b26d187367d770d7ade96be728b59b5dd858199aaa038678667f458849095",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "9324eaf7c06d2cde41f3acf48694ddf801f69c073d43d4b873afb1289a227e7e",
+      "bytes": 759,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "eec4c2303ef78ac50f2c0b80a9f48cb9297bad545fd74a1d46be8fa9f2c8ccf4",
+      "bytes": 983,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "9ee62f04e8d08459686b792c96decda91943867ccb064fe42102e38a2245bb55",
+      "bytes": 7205,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "ae1aedad121d855fd9450d2f1864ab62c0ad03c98c920b598b7c06a2cc6618a7",
+      "bytes": 15223,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "f8dfe2fe27aa9c3d05afd5ac662cca5b3d0840f9759e25c499aad6cbf30a419b",
+      "bytes": 2288,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "d50a51f83635c504267ab6f84e79e45bd9fe4e7addbd4c8405e57646977240e6",
+      "bytes": 1508,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "93939e093f6719b348d684865b94bccd69a974450dbdc1136593b9f92929e808",
+      "bytes": 4477462,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "dd9e99b586beafe60f36b21f5d5bbb482f045c821b51dcbabe6d73ef24d9c214",
+      "bytes": 3335148,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "3791015bb5d2ad99647e008ee0a8ccf2d7fd797e7430d1a0a64f75ac4174b1a8",
+      "bytes": 6044770,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "f099e498c74ecc6ed7e5fc47aadba8e7e9aacb15793768bbabfbee636e422870",
+      "bytes": 34991,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "c82933b70966623de8f37f7770b1d69eb31d1bdf0c73957d242a07c0e3578a7e",
+      "bytes": 18379,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "57db3a26129d7d6e8680ac116f1d7a59b83c99ff056b64a257f006a51456828d",
+      "bytes": 37096,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "163b554ee163ebd12df9d5f08729b778cdd8fef6c942336cc3dcf92c5b6ee298",
+      "bytes": 39084,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "6e6779c868188c58568daf11830976bd3a4d32dc8edffaf47d118ffe1689245c",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "8f61a87ed3bd140a7e4278475dbf48993b00588b3333fa1fbbc911e2750d2b5d",
+      "bytes": 19041,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "4523814fd66138392398b04bf4b9e880a188c5146b035717d61fb4f2e35a7265",
+      "bytes": 6405,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "f85538c7bc6b683ab408cd86b6dbcd5c5122b8b7e4a9d5cd8094ac3cbc872b36",
+      "bytes": 17747,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "bf74b214806d8aa0649cba8b0c0d63784f33b8a631f5c354615f957f572e2b1b",
+      "bytes": 9182023,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "San Francisco Public Works, DataSF",
+    "citation": "San Francisco Public Works, Streets Data - Historical Pavement Condition Index (PCI) Scores, DataSF, https://data.sf.gov/d/78va-8dhi (accessed 2026-11-30).",
+    "documentation_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+    "license": "Open Data Commons Public Domain Dedication and License (PDDL) v1.0",
+    "publisher": "San Francisco Public Works (DataSF)",
+    "redistribution": true,
+    "terms_excerpt": "intended to allow you to freely share, modify, and use this work for any purpose and without any restrictions",
+    "terms_url": "https://opendatacommons.org/licenses/pddl/1.0/",
+    "urls": [
+      "https://data.sf.gov/resource/78va-8dhi.json",
+      "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data"
+    ]
+  },
+  "task": {
+    "decision_user": "San Francisco Public Works pavement program manager prioritizing street segments for resurfacing.",
+    "features": [
+      {
+        "availability": "PCI score from the current decision Survey record, known when the survey is recorded.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Current pavement condition index score on the 0-100 scale recorded by the decision survey.",
+        "name": "pci_score"
+      },
+      {
+        "availability": "Calendar year derived from the change date on the decision Survey record.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Calendar year of the decision survey.",
+        "name": "survey_year"
+      },
+      {
+        "availability": "Calendar month derived from the change date on the decision Survey record.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Calendar month of the decision survey.",
+        "name": "survey_month"
+      },
+      {
+        "availability": "Street functional class recorded on the decision Survey record; the source example includes Residential.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Street functional class recorded on the decision survey.",
+        "name": "functional_class"
+      },
+      {
+        "availability": "Maintenance acceptance value recorded on the decision Survey record, normalized to Yes or No.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Whether Public Works has accepted the street for maintenance, normalized to Yes or No.",
+        "name": "street_accepted_for_maintenance"
+      },
+      {
+        "availability": "Latitude from the first Line coordinate of the decision Survey record; the coordinate order is assumed to be longitude then latitude and is confirmed against the San Francisco bounding box during construction.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Latitude of the first Line coordinate of the decision survey segment.",
+        "name": "latitude"
+      },
+      {
+        "availability": "Longitude from the first Line coordinate of the decision Survey record; the coordinate order is assumed to be longitude then latitude and is confirmed against the San Francisco bounding box during construction.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Longitude of the first Line coordinate of the decision survey segment.",
+        "name": "longitude"
+      },
+      {
+        "availability": "Haversine length computed from the Line geometry of the decision Survey record; a spherical approximation is assumed.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Approximate segment length in meters computed from the Line geometry with a haversine sum.",
+        "name": "segment_length_m"
+      },
+      {
+        "availability": "Count of Survey records for the same segment dated strictly before the decision Survey record.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Number of Survey records for the same segment dated strictly before the decision survey.",
+        "name": "prior_survey_count"
+      },
+      {
+        "availability": "PCI score from the most recent prior Survey record for the same segment; null when no prior Survey exists.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "PCI score from the most recent prior Survey record for the same segment; null when no prior Survey exists.",
+        "name": "prior_pci_score"
+      },
+      {
+        "availability": "Years from the most recent prior Survey record to the decision Survey record; null when no prior Survey exists.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Years between the most recent prior Survey and the decision survey; null when no prior Survey exists.",
+        "name": "years_since_prior_survey"
+      },
+      {
+        "availability": "Current PCI minus the most recent prior Survey PCI; null when either value is missing.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Current PCI minus the most recent prior Survey PCI; null when either value is missing.",
+        "name": "pci_change_from_prior"
+      },
+      {
+        "availability": "Treatment records for the same segment dated strictly before the decision survey; for eval and holdout rows only records dated before 2016-01-01 are used, so scored labels are excluded.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Number of Treatment records for the same segment dated strictly before the decision survey. For eval and holdout rows the count is restricted to Treatment records dated before 2016-01-01, the training window end.",
+        "name": "prior_treatment_count"
+      },
+      {
+        "availability": "Years from the most recent eligible prior Treatment to the decision survey; for eval and holdout rows only records dated before 2016-01-01 are used, so scored labels are excluded. Null when no eligible prior Treatment exists.",
+        "evidence_url": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "meaning": "Years between the most recent eligible prior Treatment and the decision survey. For eval and holdout rows the most recent eligible Treatment is restricted to records dated before 2016-01-01. Null when no eligible prior Treatment exists.",
+        "name": "years_since_last_treatment"
+      }
+    ],
+    "outcome_horizon": "4 years after the decision survey date.",
+    "population": "San Francisco street segments with a parseable Line geometry and a valid Survey record carrying a pavement condition score from 0 to 100 dated on or after 2010-01-01 and on or before 2021-12-31. Each usable decision survey contributes one row identified by the segment number joined to the survey date, so a segment with several usable surveys in the window contributes several rows at distinct dates and may appear in more than one split. The construction unit is the segment survey, not the segment: the retained run produced 110,626 rows for 12,939 distinct segment numbers, about 8.5 rows per segment, so rows are correlated within segment and the effective sample size is below the row count. Point and intersection records without a parseable LineString are excluded, as are records without a valid 0-100 condition score. Decision rows with no observed treatment whose four-year outcome window ends after the latest dated Survey or Treatment record in the current source vintage are excluded because the outcome is unobserved rather than negative; decision rows with an observed treatment are retained even when the window extends past that frontier. Because the four-year label horizon exceeds the gaps between split windows and there is no embargo, the same Treatment event can label rows in adjacent splits.",
+    "prediction_time": "The date of the segment pavement condition survey that opens the row, after that survey score and Line geometry are recorded; shipped as survey_date. Current-survey fields come from that survey record; segment Survey history uses only Survey records dated strictly before that survey date; Treatment history for train rows uses Treatment records strictly before the survey date, and for eval and holdout rows only Treatment records dated before the training window end 2016-01-01, so no scored labels enter the features.",
+    "question": "Will a San Francisco street segment receive a full curb-to-curb resurfacing treatment within four years of its pavement condition survey?",
+    "simple_references": "Majority class; current pavement condition threshold rule such as treat when the score is below 50; prior-treatment persistence using training-period treatment history; functional-class and calendar or identity controls.",
+    "split_policy": "Fixed chronological boundaries by decision survey date: train through 2015-12-31; eval 2016-01-01 through 2018-12-31; holdout 2019-01-01 through 2021-12-31. No embargo; each CNN appears in exactly one split, so no segment is shared across splits.",
+    "target": "treated_4y = 1 if the segment's CNN has any Treatment record (Treatment_or_Survey = 'Treatment') with PCI_Change_Date strictly after the decision survey date and no later than 4 years (1,461 days) after it; otherwise 0.",
+    "usefulness": "The label is a future maintenance event, not a field in the survey row. The task tests whether current pavement condition, segment class, location and prior maintenance history explain actual resurfacing, supporting budget forecasting and prioritization. It is not a copy of the pavement condition score. Because the same segment and even the same Treatment event recur across chronological splits, evaluation is known-segment temporal prediction with overlapping label windows and independent per-row scoring, not unseen-segment or independent-event generalization."
+  },
+  "rows": {
+    "train": 48333,
+    "eval": 26625,
+    "holdout": 35668
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only train.csv, eval.csv and holdout.csv with the declared columns; no auxiliary evaluation files.",
+      "probes": [],
+      "rationale": "Access is declared isolated_rows because each row is scored independently from its own prediction-time feature vector; no sequential or online state is carried between rows and no development/final forecasting staging is claimed. Rows are still partitioned by decision survey date into fixed chronological windows. Of 12,939 distinct segment numbers, 12,918 appear at different survey dates in more than one split, so the token is not a claim of entity isolation. No segment-and-date pair repeats across files, split membership follows solely the row's own decision date, and every label uses only Treatment records dated after that row's own survey date. Because the four-year label horizon exceeds the gap between split windows and there is no embargo, the same Treatment event can be a positive label for rows in adjacent splits, with 2,812 such events in the retained run, so split metrics are not independent. Prior-treatment features for eval and holdout rows use only Treatment records dated before the training window end, so scored positive labels do not enter those features."
+    },
+    "feature_evidence": {
+      "cnn": {
+        "availability": "Segment identifier recorded on every source row; used to join surveys and treatments and folded into the composite row identifier rather than shipped as a separate feature.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "functional_class": {
+        "availability": "Street functional class recorded on the decision Survey record; the source example includes Residential.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "latitude": {
+        "availability": "Latitude from the first Line coordinate of the decision Survey record; the coordinate order is assumed to be longitude then latitude and is confirmed against the San Francisco bounding box during construction.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "assumed"
+      },
+      "longitude": {
+        "availability": "Longitude from the first Line coordinate of the decision Survey record; the coordinate order is assumed to be longitude then latitude and is confirmed against the San Francisco bounding box during construction.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "assumed"
+      },
+      "pci_change_from_prior": {
+        "availability": "Current PCI minus the most recent prior Survey PCI; null when either value is missing.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "pci_score": {
+        "availability": "PCI score from the current decision Survey record, known when the survey is recorded.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "prior_pci_score": {
+        "availability": "PCI score from the most recent prior Survey record for the same segment; null when no prior Survey exists.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "prior_survey_count": {
+        "availability": "Count of Survey records for the same segment dated strictly before the decision Survey record.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "prior_treatment_count": {
+        "availability": "Treatment records for the same segment dated strictly before the decision survey; for eval and holdout rows only records dated before 2016-01-01 are used, so scored labels are excluded.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "segment_length_m": {
+        "availability": "Haversine length computed from the Line geometry of the decision Survey record; a spherical approximation is assumed.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "assumed"
+      },
+      "segment_survey_id": {
+        "availability": "Constructed composite of the segment identifier and the decision survey date; one value per shipped row.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "street_accepted_for_maintenance": {
+        "availability": "Maintenance acceptance value recorded on the decision Survey record, normalized to Yes or No.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "survey_date": {
+        "availability": "Decision survey date derived from the pci_change_date timestamp on the decision Survey record, written as an ISO calendar date; this is the shipped time column.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "survey_month": {
+        "availability": "Calendar month derived from the change date on the decision Survey record.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "survey_year": {
+        "availability": "Calendar year derived from the change date on the decision Survey record.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "years_since_last_treatment": {
+        "availability": "Years from the most recent eligible prior Treatment to the decision survey; for eval and holdout rows only records dated before 2016-01-01 are used, so scored labels are excluded. Null when no eligible prior Treatment exists.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      },
+      "years_since_prior_survey": {
+        "availability": "Years from the most recent prior Survey record to the decision Survey record; null when no prior Survey exists.",
+        "source": "https://data.sf.gov/City-Infrastructure/Streets-Data-Historical-Pavement-Condition-Index-P/78va-8dhi/about_data",
+        "status": "verified"
+      }
+    },
+    "limitations": [
+      "Current-vintage retrospective extract from a continuously updated historical file; dates and scores may have been revised after the original survey and do not prove historical operational availability.",
+      "No full-row availability ledger exists; training label timing is unverified, so no historical forecasting protocol is claimed.",
+      "Access is declared isolated_rows to mean independent per-row scoring from each row's own prediction-time feature vector, not entity isolation. The retained run has 12,918 of 12,939 segment numbers appearing at different survey dates in more than one split, and 2,812 Treatment events are positive labels in more than one split, so split metrics are not independent and effective sample size is below the row count.",
+      "The label is an administrative treatment decision shaped by budget, project bundling and policy, not a purely physical deterioration outcome.",
+      "The construction unit is the segment survey, not the segment: about 110,626 rows for 12,939 segment numbers, roughly 8.5 rows per segment, so rows are correlated within segment; Treatment records may also represent multi-segment projects.",
+      "Coverage is limited to San Francisco street segments; no national or territorial generalization.",
+      "The file contains duplicate rows, case-variant street names and point or intersection records; construction dedupes exact records, resolves repeated segment-date pairs deterministically, and excludes decision rows whose geometry does not parse as a segment line.",
+      "Four-year outcome windows are right-censored near the end of the source vintage; decision rows with no observed treatment whose window extends past the latest dated Survey or Treatment record are excluded rather than labeled 0, so scored rows skew toward earlier decision dates inside each split.",
+      "The latest dated event in the current file is used as a recording-completeness proxy; the publisher does not document it, so a treatment recorded later but dated earlier than that frontier cannot be detected.",
+      "The publisher documents pci_change_date as the date the condition score was last updated; construction uses it as both the decision survey date and the Treatment event date, so boundary cases near the four-year horizon may be classified differently than a true physical-event date would give.",
+      "The historical resource describes the event type only generically; the full curb-to-curb resurfacing reading follows the publisher's current pavement dataset dictionary rather than the historical page, and that definition is an interpretation of an administrative event code.",
+      "No pavement structure, traffic-loading, construction-history or cost fields are available, limiting feature richness.",
+      "PDDL 1.0 covers the publisher rights only; third-party rights are not cleared. DataSF terms disclaim warranties and defer to dataset-specific terms.",
+      "The publisher provides no suggested citation; the citation shown is a standard source citation.",
+      "No separate missing-indicator column is declared for years_since_last_treatment or prior_pci_score; missing prior history remains null rather than zero.",
+      "Prior-treatment features for eval and holdout rows are restricted to Treatment records dated before the training window end 2016-01-01. This prevents scored labels from entering features but makes those features stale relative to the row date.",
+      "Discovery-phase metadata estimated one row per segment and 10,000-19,000 rows; the measured unit is one row per segment survey, about 110,626 rows for 12,939 segment numbers, so the one-row-per-segment and independence claims are superseded and not used."
+    ],
+    "selection": {
+      "evidence": "Decision survey record selected before any later Treatment record is observed; the label uses only Treatment records for the same segment strictly after the decision date, and decision rows without an observed treatment whose four-year window extends past the latest dated source event are excluded rather than labeled negative. Prior-treatment features for eval and holdout rows use only Treatment records dated before the training window end 2016-01-01, so scored labels do not enter those features. Because the label horizon overlaps adjacent chronological splits, a Treatment event can label more than one row across splits; this is disclosed and rows are scored independently.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "DataSF historical pavement condition export downloaded at construction time; the resource is continuously updated, so dates and scores may be revised after the original survey and the snapshot does not prove historical operational availability.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "Current-vintage retrospective extract from a continuously updated historical file; dates and scores may have been revised after the original survey and do not prove historical operational availability.",
+    "The label is an administrative treatment decision shaped by budget, project bundling, and policy, not a purely physical deterioration outcome.",
+    "Treatment records may represent multi-segment projects, inducing correlation across segment rows; one row per CNN reduces but does not eliminate this.",
+    "Coverage is limited to San Francisco street segments; no national or territorial generalization.",
+    "The file contains duplicate rows, case-variant street names, and point/intersection records; construction must dedupe and filter to non-null Line geometry.",
+    "Four-year labels are right-censored for decision surveys near the end of the file; decision dates after 2021-12-31 are excluded.",
+    "No pavement structure, traffic-loading, construction-history, or cost fields are available, limiting feature richness.",
+    "PDDL 1.0 covers the publisher's rights only; third-party rights are not cleared. DataSF terms disclaim warranties and defer to dataset-specific terms.",
+    "The publisher provides no suggested citation; the citation shown is a standard source citation.",
+    "No full-row availability ledger exists; training label timing is unverified, so no historical forecasting protocol is claimed.",
+    "Access is declared isolated_rows to mean independent per-row scoring from each row's own prediction-time feature vector, not entity isolation. The retained run has 12,918 of 12,939 segment numbers appearing at different survey dates in more than one split, and 2,812 Treatment events are positive labels in more than one split, so split metrics are not independent and effective sample size is below the row count.",
+    "The label is an administrative treatment decision shaped by budget, project bundling and policy, not a purely physical deterioration outcome.",
+    "The construction unit is the segment survey, not the segment: about 110,626 rows for 12,939 segment numbers, roughly 8.5 rows per segment, so rows are correlated within segment; Treatment records may also represent multi-segment projects.",
+    "The file contains duplicate rows, case-variant street names and point or intersection records; construction dedupes exact records, resolves repeated segment-date pairs deterministically, and excludes decision rows whose geometry does not parse as a segment line.",
+    "Four-year outcome windows are right-censored near the end of the source vintage; decision rows with no observed treatment whose window extends past the latest dated Survey or Treatment record are excluded rather than labeled 0, so scored rows skew toward earlier decision dates inside each split.",
+    "The latest dated event in the current file is used as a recording-completeness proxy; the publisher does not document it, so a treatment recorded later but dated earlier than that frontier cannot be detected.",
+    "The publisher documents pci_change_date as the date the condition score was last updated; construction uses it as both the decision survey date and the Treatment event date, so boundary cases near the four-year horizon may be classified differently than a true physical-event date would give.",
+    "The historical resource describes the event type only generically; the full curb-to-curb resurfacing reading follows the publisher's current pavement dataset dictionary rather than the historical page, and that definition is an interpretation of an administrative event code.",
+    "No pavement structure, traffic-loading, construction-history or cost fields are available, limiting feature richness.",
+    "PDDL 1.0 covers the publisher rights only; third-party rights are not cleared. DataSF terms disclaim warranties and defer to dataset-specific terms.",
+    "No separate missing-indicator column is declared for years_since_last_treatment or prior_pci_score; missing prior history remains null rather than zero.",
+    "Prior-treatment features for eval and holdout rows are restricted to Treatment records dated before the training window end 2016-01-01. This prevents scored labels from entering features but makes those features stale relative to the row date.",
+    "Discovery-phase metadata estimated one row per segment and 10,000-19,000 rows; the measured unit is one row per segment survey, about 110,626 rows for 12,939 segment numbers, so the one-row-per-segment and independence claims are superseded and not used.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}
