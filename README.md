@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-e3ef392382fe39e1**
+
+[Dataset website](https://earino.github.io/factory-sf-pavement-treatment-4y/versions/v-e3ef392382fe39e1/) · [GitHub release](https://github.com/earino/factory-sf-pavement-treatment-4y/releases/tag/v-e3ef392382fe39e1) · [Hugging Face](https://huggingface.co/datasets/earino/factory-sf-pavement-treatment-4y/tree/v-e3ef392382fe39e1) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: 193b26d187367d770d7ade96be728b59b5dd858199aaa038678667f458849095
+<!-- /dataset-factory:links -->
+
 # Will a San Francisco street segment receive full resurfacing within four years? Forward treatment prediction from historical pavement condition surveys
 
 Will a San Francisco street segment receive a full curb-to-curb resurfacing treatment within four years of its pavement condition survey?
